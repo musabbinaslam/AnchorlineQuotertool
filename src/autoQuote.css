@@ -1,0 +1,542 @@
+/* ═══════════════════════════════════════════════════════════
+   ANCHOR LINE INSURANCE — AUTO QUOTE FUNNEL STYLES
+   Premium Theme: Gold & Blue (Enhanced)
+   ═══════════════════════════════════════════════════════════ */
+
+/* Use ID selector for higher specificity */
+#autoQuoteContainer .auto-funnel {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    padding: 3rem;
+    text-align: center;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Funnel Container Background */
+#autoQuoteContainer {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+/* Inline Error Message */
+.funnel-error {
+    background: #fff5f5;
+    color: #c53030;
+    border: 1px solid #feb2b2;
+    border-radius: 12px;
+    padding: 0.8rem 1.2rem;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: 'Outfit', sans-serif;
+    animation: errorSlide 0.3s ease-out;
+}
+
+@keyframes errorSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Back Button */
+.funnel-btn-back {
+    background: none;
+    border: none;
+    color: #718096;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    transition: all 0.2s;
+    font-family: 'Outfit', sans-serif;
+    display: block;
+    text-align: left;
+    margin-bottom: 0.5rem;
+}
+
+.funnel-btn-back:hover {
+    color: var(--clr-blue);
+    background: #edf2f7;
+}
+
+/* Progress Bar */
+.funnel-progress-container {
+    margin-bottom: 2.5rem;
+}
+
+.funnel-progress-label {
+    font-size: 1.2rem;
+    color: var(--clr-text-2);
+    margin-bottom: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.highlight-loc {
+    color: var(--clr-blue);
+    font-weight: 800;
+}
+
+.funnel-progress-bar {
+    height: 16px;
+    background: #e2e8f0;
+    border-radius: 100px;
+    position: relative;
+    margin-bottom: 0.5rem;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.funnel-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--clr-blue) 0%, #4299e1 100%);
+    border-radius: 100px;
+    position: relative;
+    transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    box-shadow: 0 2px 5px rgba(66, 153, 225, 0.4);
+}
+
+.funnel-car-icon {
+    position: absolute;
+    right: -14px;
+    top: -10px;
+    font-size: 1.8rem;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+
+.funnel-progress-text {
+    font-size: 0.9rem;
+    color: var(--clr-text-3);
+    margin-top: 0.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Question Typography */
+.funnel-question {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    color: #1a202c;
+    margin-bottom: 2.5rem;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+/* Grids & Lists */
+.funnel-grid-year {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    gap: 1rem;
+}
+
+.funnel-grid-make {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1.2rem;
+}
+
+.funnel-list-model,
+.funnel-list-options {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.funnel-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.funnel-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8rem;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+/* Enhanced Buttons - Neumorphic-ish depth */
+.funnel-btn-year,
+.funnel-btn-option,
+.funnel-btn-list {
+    background: white;
+    border: 2px solid #edf2f7;
+    border-radius: 16px;
+    padding: 1.1rem;
+    font-size: 1.1rem;
+    color: var(--clr-text);
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    font-weight: 600;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    font-family: 'Outfit', sans-serif;
+}
+
+.funnel-btn-year:hover,
+.funnel-btn-option:hover,
+.funnel-btn-list:hover {
+    border-color: var(--clr-blue);
+    background: #fff;
+    color: var(--clr-blue);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(66, 153, 225, 0.2);
+}
+
+.funnel-btn-year.active,
+.funnel-btn-option.active {
+    background: var(--clr-blue);
+    color: white;
+    border-color: var(--clr-blue);
+    box-shadow: 0 10px 15px -3px rgba(66, 153, 225, 0.4);
+}
+
+/* Make Buttons with Images */
+.funnel-btn-make {
+    background: white;
+    border: 2px solid #edf2f7;
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    height: 100%;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.funnel-btn-make:hover {
+    border-color: var(--clr-blue);
+    box-shadow: 0 10px 15px -3px rgba(66, 153, 225, 0.2);
+    transform: translateY(-4px);
+}
+
+.funnel-btn-make img {
+    height: 52px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+    filter: grayscale(100%);
+    transition: filter 0.2s;
+}
+
+.funnel-btn-make:hover img {
+    filter: grayscale(0%);
+}
+
+.funnel-btn-make span {
+    font-weight: 700;
+    color: var(--clr-text);
+    font-size: 1rem;
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Input Fields */
+.funnel-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.funnel-input {
+    width: 100%;
+    padding: 1.4rem 1.5rem;
+    font-size: 1.3rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    outline: none;
+    transition: all 0.2s;
+    background: #f8f9fa;
+    color: var(--clr-text);
+    text-align: center;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+}
+
+.funnel-input::placeholder {
+    color: #a0aec0;
+}
+
+.funnel-input:focus {
+    border-color: var(--clr-blue);
+    background: white;
+    box-shadow: 0 0 0 4px var(--clr-blue-glow);
+}
+
+/* Primary Button (Continue/Submit) */
+.funnel-btn-primary {
+    background: var(--grad-accent);
+    /* Gold Gradient */
+    color: white;
+    font-weight: 800;
+    font-size: 1.3rem;
+    padding: 1.2rem 2rem;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    width: 100%;
+    margin-top: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: 0 4px 15px rgba(214, 158, 46, 0.3);
+}
+
+.funnel-btn-primary:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(214, 158, 46, 0.5);
+}
+
+.funnel-btn-primary:active {
+    transform: translateY(-1px);
+}
+
+/* Result Screen */
+.funnel-result-container {
+    padding: 1rem;
+}
+
+.funnel-result-header {
+    font-size: 2.2rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+
+.funnel-result-sub {
+    font-size: 1.1rem;
+    color: var(--clr-text-2);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.funnel-rate-lock {
+    background: linear-gradient(to bottom, #fffaf0, #fff);
+    border: 2px solid #fbd38d;
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    animation: popIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Legal Text */
+.funnel-legal {
+    font-size: 0.8rem;
+    color: #718096;
+    margin-top: 2rem;
+    line-height: 1.6;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Post-Submission Disclaimer */
+.funnel-disclaimer {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+    text-align: left;
+    font-size: 0.72rem;
+    color: #8a94a6;
+    line-height: 1.7;
+    font-family: 'Outfit', sans-serif;
+}
+
+.funnel-disclaimer p {
+    margin-bottom: 0.8rem;
+}
+
+.funnel-disclaimer p:last-child {
+    margin-bottom: 0;
+}
+
+.funnel-disclaimer a {
+    color: var(--clr-blue, #2b6cb0);
+    text-decoration: underline;
+    text-decoration-color: rgba(43, 108, 176, 0.3);
+    transition: text-decoration-color 0.2s;
+}
+
+.funnel-disclaimer a:hover {
+    text-decoration-color: var(--clr-blue, #2b6cb0);
+}
+
+/* Animations */
+.funnel-content.is-visible {
+    animation: fadeInSlideUp 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Shaky Animation */
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    10%,
+    30%,
+    50%,
+    70%,
+    90% {
+        transform: translateX(-4px) rotate(-2deg);
+    }
+
+    20%,
+    40%,
+    60%,
+    80% {
+        transform: translateX(4px) rotate(2deg);
+    }
+}
+
+.funnel-btn-shaky {
+    animation: shake 3s infinite ease-in-out;
+    animation-delay: 2s;
+    /* Wait before shaking */
+    box-shadow: 0 0 20px rgba(214, 158, 46, 0.6);
+    background: linear-gradient(135deg, #d69e2e 0%, #ed8936 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Shine effect on shaky button */
+.funnel-btn-shaky::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shine 3s infinite;
+    animation-delay: 2s;
+}
+
+@keyframes shine {
+    0% {
+        left: -100%;
+    }
+
+    20% {
+        left: 200%;
+    }
+
+    100% {
+        left: 200%;
+    }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #autoQuoteContainer {
+        padding: 1rem;
+        background: transparent;
+        align-items: center;
+    }
+
+    #autoQuoteContainer .auto-funnel {
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        border-radius: 16px;
+        padding: 1.5rem 0.8rem;
+        width: 100%;
+    }
+
+    .funnel-question {
+        font-size: 1.5rem;
+        margin-bottom: 1.2rem;
+    }
+
+    /* Compact Buttons for Mobile */
+    .funnel-btn-year,
+    .funnel-btn-option {
+        padding: 0.6rem 0.4rem;
+        font-size: 0.95rem;
+        border-radius: 10px;
+    }
+
+    .funnel-btn-make {
+        padding: 0.8rem 0.4rem;
+        border-radius: 12px;
+    }
+
+    .funnel-btn-make img {
+        height: 36px;
+        margin-bottom: 0.3rem;
+    }
+
+    .funnel-btn-make span {
+        font-size: 0.85rem;
+    }
+
+    /* Grid Adjustments */
+    .funnel-grid-year {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0.5rem;
+    }
+
+    .funnel-grid-make {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.5rem;
+    }
+
+    .funnel-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.6rem;
+    }
+
+    .highlight-loc {
+        display: block;
+        font-size: 0.9em;
+    }
+}
